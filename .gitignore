@@ -1,0 +1,7 @@
+.env
+.venv/
+model_cache/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/flipkart_com-ecommerce_sample.csv
