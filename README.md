@@ -92,6 +92,14 @@ Basic frontend functional testing covered six scenarios, including metadata filt
 - Structured output validation
 - Conversation memory
 - Real-time product information
+## Dataset Attribution
+
+- Dataset: Flipkart Products
+- Creator: PromptCloud
+- Source: https://www.kaggle.com/datasets/PromptCloudHQ/flipkart-products
+- License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- Modifications: Data cleaning, column selection, sampling of 200 products, embedding generation and vector indexing.
+- The processed dataset and derived catalog data in ChromaDB are distributed under CC BY-SA 4.0.
 
 ## Author
 
